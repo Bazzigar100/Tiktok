@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="profile-container">
+        <div class="profile-header">
+            <img src="https://i.pravatar.cc/150?u=profile" alt="profile-pic" id="profile-avatar">
+            <div class="profile-info">
+                <h1 id="profile-username">@username</h1>
+                <p id="profile-bio">This is your bio.</p>
+                <div class="profile-actions">
+                    <button id="back-btn">Back</button>
+                    <button id="follow-btn">Follow</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="video-gallery" id="video-gallery">
+            <!-- Videos/photos will be loaded here -->
+        </div>
+    </div>
+    <script src="profile.js"></script>
+    <div class="bottom-nav">
+        <button id="home-btn">Home</button>
+        <button id="discover-btn">Discover</button>
+        <button class="upload-btn" id="upload-btn">
+            <input type="file" id="upload-input-profile" accept="video/*,image/*" style="display: none;">
+            +
+        </button>
+        <button id="inbox-btn">Inbox</button>
+        <button id="me-btn">Me</button>
+        <button id="premium-btn">⭐</button>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
